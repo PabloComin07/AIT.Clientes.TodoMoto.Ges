@@ -1,0 +1,23 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="15.0">
+  <PropertyGroup>
+    <PublishUrlHistory>D:\Proyectos\A-IT\Clientes\TodoMoto\GES_TodoMoto\Deploy\|F:\Proyectos\AllianceIT\Clientes\TodoMoto\GES_TodoMoto\Deploy\|E:\Proyectos\AllianceIT\Clientes\TodoMoto\GES_TodoMoto\Deploy\|E:\Proyectos\AllianceIT\Clientes\TodoMoto\GES_TodoMoto\Deploy_Demo\|publish\</PublishUrlHistory>
+    <InstallUrlHistory>\\SERVER\A-IT\Deploy-GES\|\\SERVER\A-IT\Deploy-GES-DEMO\</InstallUrlHistory>
+    <SupportUrlHistory>
+    </SupportUrlHistory>
+    <UpdateUrlHistory>
+    </UpdateUrlHistory>
+    <BootstrapperUrlHistory>
+    </BootstrapperUrlHistory>
+    <ErrorReportUrlHistory>
+    </ErrorReportUrlHistory>
+    <FallbackCulture>es-ES</FallbackCulture>
+    <VerifyUploadedFiles>false</VerifyUploadedFiles>
+    <ProjectView>ShowAllFiles</ProjectView>
+  </PropertyGroup>
+  <PropertyGroup>
+    <EnableSecurityDebugging>false</EnableSecurityDebugging>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ReferencePath>C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\</ReferencePath>
+  </PropertyGroup>
+</Project>
